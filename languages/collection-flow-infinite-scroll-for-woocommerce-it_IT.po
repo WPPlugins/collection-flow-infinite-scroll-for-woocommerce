@@ -1,0 +1,484 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: collection-flow-infinite-scroll-for-woocommerce\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: collection-flow-infinite-scroll-for-woocommerce\n"
+
+#: collection-flow-infinite-scroll-for-woocommerce.php:131
+msgid ""
+"Collection Flow – Infinite Scroll for WooCommerce requires WooCommerce to be"
+" installed and active."
+msgstr ""
+"Collection Flow – Infinite Scroll for WooCommerce richiede che WooCommerce "
+"sia installato e attivo."
+
+#: includes/class-cfisfw-features.php:220
+msgid "Load more products"
+msgstr "Carica altri prodotti"
+
+#: includes/class-cfisfw-features.php:221
+msgid "Loading…"
+msgstr "Caricamento…"
+
+#: includes/class-cfisfw-features.php:222
+msgid "You have seen all products."
+msgstr "Hai visto tutti i prodotti."
+
+#: includes/class-cfisfw-features.php:317
+msgid "Infinite scroll"
+msgstr "Scorrimento infinito"
+
+#: includes/class-cfisfw-features.php:320
+msgid "Enable on shop and category pages"
+msgstr "Attiva nelle pagine del negozio e delle categorie"
+
+#: includes/class-cfisfw-features.php:321
+msgid "Loading mode"
+msgstr "Modalità di caricamento"
+
+#: includes/class-cfisfw-features.php:322
+msgid "Distance from the bottom that triggers loading (px)"
+msgstr "Distanza dal fondo che avvia il caricamento (px)"
+
+#: includes/class-cfisfw-features.php:329
+msgid "Texts"
+msgstr "Testi"
+
+#: includes/class-cfisfw-features.php:331
+msgid "Theme compatibility (advanced)"
+msgstr "Compatibilità con il tema (avanzate)"
+
+#: includes/class-cfisfw-features.php:332
+msgid "Pages loaded automatically before showing a button (0 = unlimited)"
+msgstr ""
+"Pagine caricate automaticamente prima di mostrare un pulsante (0 = "
+"illimitate)"
+
+#: includes/class-cfisfw-features.php:333
+msgid "Show the last loaded page in the address bar"
+msgstr "Mostra l’ultima pagina caricata nella barra degli indirizzi"
+
+#: includes/class-cfisfw-features.php:344
+msgid "Button text"
+msgstr "Testo del pulsante"
+
+#: includes/class-cfisfw-features.php:345
+msgid "Loading text"
+msgstr "Testo di caricamento"
+
+#: includes/class-cfisfw-features.php:346
+msgid "End of list text"
+msgstr "Testo di fine elenco"
+
+#: includes/class-cfisfw-features.php:347
+msgid "Products container"
+msgstr "Contenitore dei prodotti"
+
+#: includes/class-cfisfw-features.php:348
+msgid "Product item"
+msgstr "Elemento prodotto"
+
+#: includes/class-cfisfw-features.php:349
+msgid "Pagination wrapper"
+msgstr "Contenitore della paginazione"
+
+#: includes/class-cfisfw-features.php:350
+msgid "Next page link"
+msgstr "Link alla pagina successiva"
+
+#: includes/class-cfisfw-features.php:437
+msgid ""
+"CSS selectors used to find products and pagination. The defaults work with "
+"classic and block themes; change them only if your theme uses custom markup."
+msgstr ""
+"Selettori CSS usati per trovare i prodotti e la paginazione. I valori "
+"predefiniti funzionano con i temi classici e a blocchi; modificali solo se "
+"il tuo tema usa un markup personalizzato."
+
+#: includes/class-cfisfw-features.php:453
+msgid ""
+"Automatic mode only. 0 keeps loading until the last page; for example 3 "
+"loads three pages while scrolling and then shows the \"Load more\" button."
+msgstr ""
+"Solo in modalità automatica. 0 continua a caricare fino all’ultima pagina; "
+"ad esempio 3 carica tre pagine durante lo scorrimento e poi mostra il "
+"pulsante «Carica altri»."
+
+#: includes/class-cfisfw-features.php:455
+msgid ""
+"How close to the end of the product list the visitor must scroll before the "
+"next page loads."
+msgstr ""
+"Quanto vicino alla fine dell’elenco prodotti deve scorrere il visitatore "
+"prima che venga caricata la pagina successiva."
+
+#: includes/class-cfisfw-features.php:474
+#: includes/class-cfisfw-features.php:489
+msgid "Automatic while scrolling"
+msgstr "Automatico durante lo scorrimento"
+
+#: includes/class-cfisfw-features.php:475
+#: includes/class-cfisfw-features.php:490
+msgid "\"Load more\" button"
+msgstr "Pulsante «Carica altri»"
+
+#: includes/class-cfisfw-features.php:655
+msgid "Could not load more products. Try again."
+msgstr "Impossibile caricare altri prodotti. Riprova."
+
+#: includes/class-cfisfw-features.php:656
+msgid "More products cannot be added on this page."
+msgstr "In questa pagina non è possibile aggiungere altri prodotti."
+
+#: includes/class-cfisfw-features.php:657
+msgid "Open the next page"
+msgstr "Apri la pagina successiva"
+
+#: includes/class-cfisfw-plugin.php:107 includes/class-cfisfw-plugin.php:108
+msgid "Collection Flow"
+msgstr "Collection Flow"
+
+#: includes/class-cfisfw-plugin.php:128
+msgid "More options are available in the Pro version."
+msgstr "Altre opzioni sono disponibili nella versione Pro."
+
+#: includes/class-cfisfw-plugin.php:130
+msgid "See Pro and start a 7-day free trial"
+msgstr "Scopri Pro e inizia la prova gratuita di 7 giorni"
+
+#: includes/class-cfisfw-features.php:384
+msgid "Plugin data"
+msgstr "Dati del plugin"
+
+#: includes/class-cfisfw-features.php:387
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Elimina tutti i dati del plugin quando il plugin viene eliminato"
+
+#: includes/class-cfisfw-features.php:430
+msgid ""
+"Off by default. When ticked, deleting the plugin on the Plugins screen also "
+"deletes its settings. When unticked, the settings are kept for a later "
+"reinstall. Products, orders and your theme are never changed."
+msgstr ""
+"Disattivato per impostazione predefinita. Se selezionato, l’eliminazione del"
+" plugin dalla schermata Plugin elimina anche le sue impostazioni. Se non "
+"selezionato, le impostazioni vengono conservate per una successiva "
+"reinstallazione. I prodotti, gli ordini e il tuo tema non vengono mai "
+"modificati."
+
+#. translators: %s: link to the shop page.
+#: includes/class-cfisfw-features.php:190
+msgid ""
+"Collection Flow could not find the product list on %s, so the normal page "
+"links are shown there. This happens when the shop page is built with a page "
+"builder (for example Elementor Pro or Divi) or with a theme that prints its "
+"own product grid. See \"Does it work with my theme?\" in the documentation."
+msgstr ""
+"Collection Flow non ha trovato l’elenco dei prodotti su %s, quindi lì "
+"vengono mostrati i normali link di paginazione. Succede quando la pagina del"
+" negozio è creata con un page builder (ad esempio Elementor Pro o Divi) o "
+"con un tema che stampa la propria griglia di prodotti. Vedi «Funziona con il"
+" mio tema?» nella documentazione."
+
+#: includes/class-cfisfw-features.php:323
+msgid "Show the product counter"
+msgstr "Mostra il contatore dei prodotti"
+
+#: includes/class-cfisfw-features.php:456
+msgid ""
+"Below the products, for example \"Showing 24 of 96 products\", updated as "
+"pages are added."
+msgstr ""
+"Sotto i prodotti, ad esempio «Visualizzati 24 di 96 prodotti», aggiornato "
+"man mano che vengono aggiunte pagine."
+
+#: includes/class-cfisfw-features.php:606
+msgid "This is not a valid CSS selector."
+msgstr "Questo non è un selettore CSS valido."
+
+#. translators: %d: number of products just added to the list.
+#: includes/class-cfisfw-features.php:662
+msgid "Show previous products"
+msgstr "Mostra i prodotti precedenti"
+
+#. translators: 1: number of products shown, 2: number of products in the shop
+#. or category.
+#: includes/class-cfisfw-features.php:664
+msgid "Showing %1$d of %2$d product"
+msgid_plural "Showing %1$d of %2$d products"
+msgstr[0] "Visualizzati %1$d di %2$d prodotto"
+msgstr[1] "Visualizzati %1$d di %2$d prodotti"
+
+#: collection-flow-infinite-scroll-for-woocommerce.php:103
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/class-cfisfw-features.php:324
+msgid "Show a \"Back to top\" button"
+msgstr "Mostra un pulsante «Torna su»"
+
+#: includes/class-cfisfw-features.php:328
+msgid "Shopping experience"
+msgstr "Esperienza di acquisto"
+
+#: includes/class-cfisfw-features.php:330
+msgid "Button style"
+msgstr "Stile del pulsante"
+
+#: includes/class-cfisfw-features.php:334
+msgid "Loading mode on phones"
+msgstr "Modalità di caricamento sui telefoni"
+
+#: includes/class-cfisfw-features.php:335
+msgid "Keep the visitor's place when they come back"
+msgstr "Mantieni la posizione del visitatore quando torna"
+
+#: includes/class-cfisfw-features.php:336
+msgid "Show a \"Load previous products\" button on later pages"
+msgstr ""
+"Mostra un pulsante «Carica i prodotti precedenti» nelle pagine successive"
+
+#: includes/class-cfisfw-features.php:337
+msgid "Show a progress bar under the counter"
+msgstr "Mostra una barra di avanzamento sotto il contatore"
+
+#: includes/class-cfisfw-features.php:338
+msgid "Fade in new products"
+msgstr "Mostra i nuovi prodotti in dissolvenza"
+
+#: includes/class-cfisfw-features.php:339
+msgid "Preload the next page"
+msgstr "Precarica la pagina successiva"
+
+#: includes/class-cfisfw-features.php:340
+msgid "Send loaded pages to Google Analytics / Tag Manager"
+msgstr "Invia le pagine caricate a Google Analytics / Tag Manager"
+
+#: includes/class-cfisfw-features.php:341
+msgid "Button background color"
+msgstr "Colore di sfondo del pulsante"
+
+#: includes/class-cfisfw-features.php:342
+msgid "Button text color"
+msgstr "Colore del testo del pulsante"
+
+#: includes/class-cfisfw-features.php:343
+msgid "Page builder shop grid"
+msgstr "Griglia prodotti di un page builder"
+
+#: includes/class-cfisfw-features.php:400
+#: includes/class-cfisfw-features.php:408
+msgid "Check my theme"
+msgstr "Controlla il mio tema"
+
+#: includes/class-cfisfw-features.php:407
+msgid ""
+"Opens your shop page in the background and checks that the plugin finds the "
+"product list, its page links and the link to the next page."
+msgstr ""
+"Apre la pagina del negozio in background e controlla che il plugin trovi "
+"l’elenco dei prodotti, i suoi link di paginazione e il link alla pagina "
+"successiva."
+
+#: includes/class-cfisfw-features.php:454
+msgid ""
+"The address changes to the last page loaded (for example /shop/page/3/), so "
+"a reload or a shared link opens that page directly. Earlier pages can be "
+"added back with the \"Load previous products\" button."
+msgstr ""
+"L’indirizzo diventa quello dell’ultima pagina caricata (ad esempio "
+"/shop/page/3/), quindi un ricaricamento o un link condiviso apre "
+"direttamente quella pagina. Le pagine precedenti possono essere aggiunte di "
+"nuovo con il pulsante «Carica i prodotti precedenti»."
+
+#: includes/class-cfisfw-features.php:457
+msgid ""
+"A small button in the corner after the visitor has scrolled down a long "
+"list."
+msgstr ""
+"Un piccolo pulsante nell’angolo dopo che il visitatore ha fatto scorrere un "
+"lungo elenco."
+
+#: includes/class-cfisfw-features.php:458
+msgid ""
+"For example automatic loading on phones and a \"Load more\" button on "
+"computers. Phones are screens up to 767 px wide."
+msgstr ""
+"Ad esempio caricamento automatico sui telefoni e un pulsante «Carica altro» "
+"sui computer. I telefoni sono schermi larghi fino a 767 px."
+
+#: includes/class-cfisfw-features.php:459
+msgid ""
+"After opening a product, the Back button brings the visitor back to the same"
+" place in the list, with the pages they had loaded."
+msgstr ""
+"Dopo aver aperto un prodotto, il pulsante Indietro riporta il visitatore "
+"nello stesso punto dell’elenco, con le pagine che aveva caricato."
+
+#: includes/class-cfisfw-features.php:460
+msgid ""
+"When a visitor opens a later page directly (for example from a search "
+"engine), a button above the list adds the earlier products. Off: a link to "
+"the previous page."
+msgstr ""
+"Quando un visitatore apre direttamente una pagina successiva (ad esempio da "
+"un motore di ricerca), un pulsante sopra l’elenco aggiunge i prodotti "
+"precedenti. Disattivato: un link alla pagina precedente."
+
+#: includes/class-cfisfw-features.php:461
+msgid ""
+"The next page is fetched in the background when the visitor gets near the "
+"end of the list, so it appears at once."
+msgstr ""
+"La pagina successiva viene scaricata in background quando il visitatore si "
+"avvicina alla fine dell’elenco, così appare subito."
+
+#: includes/class-cfisfw-features.php:462
+msgid ""
+"Adds a \"cfisfw_page_loaded\" event to the Tag Manager data layer and a GA4 "
+"\"view_item_list\" event (when gtag.js is on the page) for each loaded page."
+" Off by default."
+msgstr ""
+"Aggiunge per ogni pagina caricata un evento «cfisfw_page_loaded» al data "
+"layer di Tag Manager e un evento GA4 «view_item_list» (quando gtag.js è "
+"nella pagina). Disattivato per impostazione predefinita."
+
+#: includes/class-cfisfw-features.php:463
+msgid ""
+"A color such as #1e73be. Leave empty to keep your theme's button style."
+msgstr ""
+"Un colore come #1e73be. Lascia vuoto per mantenere lo stile dei pulsanti del"
+" tema."
+
+#: includes/class-cfisfw-features.php:464
+msgid ""
+"For shop pages built with Elementor Pro (Archive Products), Divi (Shop "
+"module) or another builder that shows the products with a WooCommerce "
+"shortcode grid: the first paginated product grid of a shop or category page "
+"gets infinite scrolling."
+msgstr ""
+"Per pagine del negozio create con Elementor Pro (Archive Products), Divi "
+"(modulo Negozio) o un altro builder che mostra i prodotti con una griglia "
+"shortcode di WooCommerce: la prima griglia di prodotti paginata di una "
+"pagina negozio o categoria riceve lo scorrimento infinito."
+
+#: includes/class-cfisfw-features.php:488
+msgid "Same as above"
+msgstr "Come sopra"
+
+#: includes/class-cfisfw-features.php:582
+msgid "Checking your shop page…"
+msgstr "Controllo della pagina del negozio…"
+
+#: includes/class-cfisfw-features.php:583
+msgid "The shop page could not be opened."
+msgstr "Impossibile aprire la pagina del negozio."
+
+#: includes/class-cfisfw-features.php:584
+msgid ""
+"Infinite scroll is turned off: tick \"Enable on shop and category pages\" "
+"and save, then check again."
+msgstr ""
+"Lo scorrimento infinito è disattivato: spunta «Attiva nelle pagine del "
+"negozio e delle categorie», salva e controlla di nuovo."
+
+#: includes/class-cfisfw-features.php:585
+msgid ""
+"The plugin's script is not on the shop page. A caching or optimisation "
+"plugin may serve an old copy of the page: clear its cache."
+msgstr ""
+"Lo script del plugin non è nella pagina del negozio. Un plugin di cache o di"
+" ottimizzazione potrebbe servire una vecchia copia della pagina: svuota la "
+"sua cache."
+
+#. translators: %d: number of products found.
+#: includes/class-cfisfw-features.php:587
+msgid "Product list found (products on the first page: %d)."
+msgstr "Elenco dei prodotti trovato (prodotti nella prima pagina: %d)."
+
+#. translators: %d: number of products found.
+#: includes/class-cfisfw-features.php:588
+msgid ""
+"The product list of the shop page was not found. The normal page links are "
+"kept."
+msgstr ""
+"L’elenco dei prodotti della pagina del negozio non è stato trovato. I "
+"normali link di paginazione restano."
+
+#: includes/class-cfisfw-features.php:590
+msgid "Page links found."
+msgstr "Link di paginazione trovati."
+
+#: includes/class-cfisfw-features.php:591
+msgid ""
+"No page links: all products fit on one page, so there is nothing to load. "
+"Add products or show fewer per page to see infinite scroll."
+msgstr ""
+"Nessun link di paginazione: tutti i prodotti stanno in una pagina, quindi "
+"non c’è nulla da caricare. Aggiungi prodotti o mostrane meno per pagina per "
+"vedere lo scorrimento infinito."
+
+#: includes/class-cfisfw-features.php:592
+msgid "Link to the next page found. Infinite scroll works on this page."
+msgstr ""
+"Link alla pagina successiva trovato. Lo scorrimento infinito funziona su "
+"questa pagina."
+
+#. translators: %d: number of products just added to the list.
+#: includes/class-cfisfw-features.php:659
+#: includes/class-cfisfw-features.php:661
+msgid "%d product added"
+msgid_plural "%d products added"
+msgstr[0] "%d prodotto aggiunto"
+msgstr[1] "%d prodotti aggiunti"
+
+#. translators: 1: number of products shown, 2: number of products in the shop
+#. or category.
+#: includes/class-cfisfw-features.php:665
+msgid "Back to top"
+msgstr "Torna su"
+
+#: includes/class-cfisfw-features.php:677
+msgid "Load previous products"
+msgstr "Carica i prodotti precedenti"
+
+#. translators: %d: number of products found.
+#: includes/class-cfisfw-features.php:589
+msgid ""
+"The shop page seems to be built with a page builder. The Pro version can add"
+" infinite scroll to a page builder's product grid."
+msgstr ""
+"La pagina del negozio sembra creata con un page builder. La versione Pro può"
+" aggiungere lo scorrimento infinito alla griglia prodotti di un page "
+"builder."
+
+#: includes/class-cfisfw-features.php:593
+msgid ""
+"Page links found, but no link to the next page. Your theme may use its own "
+"page links."
+msgstr ""
+"Link di paginazione trovati, ma nessun link alla pagina successiva. Il tema "
+"potrebbe usare link di paginazione propri."
+
+#: includes/class-cfisfw-features.php:597
+msgid ""
+"The shop page seems to be built with a page builder: tick \"Page builder "
+"shop grid\" under Theme compatibility, save, and check again."
+msgstr ""
+"La pagina del negozio sembra creata con un page builder: spunta «Griglia "
+"prodotti di un page builder» in Compatibilità con il tema, salva e controlla"
+" di nuovo."
+
+#: includes/class-cfisfw-features.php:598
+msgid ""
+"Page links found, but no link to the next page. If your theme uses custom "
+"page links, set the \"Next page link\" selector under Theme compatibility."
+msgstr ""
+"Link di paginazione trovati, ma nessun link alla pagina successiva. Se il "
+"tema usa link di paginazione propri, imposta il selettore «Link alla pagina "
+"successiva» in Compatibilità con il tema."
